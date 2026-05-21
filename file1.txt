@@ -3,3 +3,5 @@ skfjla
 afaldja 
 add file for stash
 stash 2 for lines4
+modify main to merge
+ç
