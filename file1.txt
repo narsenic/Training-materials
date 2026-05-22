@@ -4,4 +4,4 @@ afaldja
 add file for stash
 stash 2 for lines4
 modify main to merge
-ç
+ç i added this line squash moffffs
